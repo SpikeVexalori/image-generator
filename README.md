@@ -4,6 +4,15 @@ A Python CLI that generates images with **duck.ai** through its internal chat en
 
 > **Unofficial project.** This tool is not affiliated with DuckDuckGo. The endpoint and protocol are undocumented and may change or stop working at any time.
 
+## Sample Outputs
+
+All images below were generated with `gpt-6-luna` through this script. Results are non-deterministic, so your output will differ. Click an image to open the full-size file; prompts and details are also listed in [`examples/README.md`](examples/README.md).
+
+| **Fox under a glowing mushroom** | **Cozy reading nook** | **Neon city in the rain** |
+| :---: | :---: | :---: |
+| [![Fox sitting under a glowing mushroom in an enchanted forest](examples/sample-01.jpg)](examples/sample-01.jpg) | [![Cozy reading nook with a sleeping cat, plants, and rain outside the window](examples/sample-02.jpg)](examples/sample-02.jpg) | [![Neon-lit city street at night with reflections on wet pavement](examples/sample-03.jpg)](examples/sample-03.jpg) |
+| Default prompt: `create any image` | `a cozy reading nook with warm morning light, rain on the window, lush plants, storybook illustration` | `a neon-lit city street in the rain at night, cinematic cyberpunk atmosphere, reflections on wet pavement` |
+
 ## Features
 
 - Sends a prompt to `gpt-6-luna` and reads the image produced by the `GenerateImage` tool over SSE.
@@ -171,12 +180,17 @@ python duckai_image.py --prompt "a cozy reading nook with warm morning light"
 ├── README.md
 ├── challenge_solver.js        # Node + jsdom challenge solver
 ├── duckai_image.py            # Main CLI script
+├── examples/
+│   ├── README.md              # Sample prompts and details
+│   ├── sample-01.jpg
+│   ├── sample-02.jpg
+│   └── sample-03.jpg
 ├── package.json
 ├── package-lock.json
 └── requirements.txt
 ```
 
-Generated images are named `duckai_<model>_<YYYYMMDD_HHMMSS>.<ext>` and are ignored by Git.
+Generated images are named `duckai_<model>_<YYYYMMDD_HHMMSS>.<ext>` and are ignored by Git. Curated showcase images live in `examples/` and are committed intentionally.
 
 ## Troubleshooting
 
