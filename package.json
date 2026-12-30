@@ -1,0 +1,16 @@
+{
+  "name": "duckai-image-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generate images with duck.ai (GPT-6 Luna) via the duckchat SSE endpoint and an X-Vqd-Hash-1 challenge solver",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "check": "node --check challenge_solver.js"
+  },
+  "dependencies": {
+    "jsdom": "^30.1.3"
+  }
+}
